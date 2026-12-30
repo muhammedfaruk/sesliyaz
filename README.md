@@ -9,9 +9,20 @@ macOS'ta herhangi bir yazı alanına sesle yazmanızı sağlayan menü çubuğu 
 ## Gereksinimler
 
 - macOS 26 veya üstü
-- Derlemek için Swift 6.2 veya üstünü içeren Xcode
+- Hazır sürüm için Apple Silicon (M serisi) Mac
+- Kaynaktan derlemek için Swift 6.2 veya üstünü içeren Xcode
 
 ## Kurulum
+
+### Hazır sürüm
+
+1. [SesliYaz.dmg](https://github.com/muhammedfaruk/sesliyaz/releases/latest/download/SesliYaz.dmg) dosyasını indirip açın.
+2. SesliYaz'ı Applications (Uygulamalar) klasörüne sürükleyin ve oradan açın.
+3. Uygulama Apple tarafından onaylanmadığı (notarize edilmediği) için macOS ilk açılışı engeller. Sistem Ayarları → Gizlilik ve Güvenlik bölümünün altındaki **Yine de Aç** düğmesine basın.
+
+Yeni sürüme geçtiğinizde Erişilebilirlik ve Mikrofon izinlerini yeniden vermeniz gerekebilir.
+
+### Kaynaktan derleme
 
 ```sh
 git clone https://github.com/muhammedfaruk/sesliyaz.git
@@ -71,3 +82,9 @@ Konuşma tanımayı mikrofon olmadan, bir ses dosyasıyla deneyebilirsiniz:
 ```sh
 .build/release/SesliYaz --transcribe kayit.aiff tr-TR
 ```
+
+`./dmg.sh` dağıtım için `build/SesliYaz.dmg` dosyasını üretir.
+
+## Lisans
+
+[MIT](LICENSE)
